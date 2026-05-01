@@ -1,0 +1,37 @@
+# Compiled output
+/dist
+/tmp
+/out-tsc
+/bazel-out
+/server/dist
+
+# Node
+/node_modules
+npm-debug.log
+yarn-error.log
+
+# IDEs and editors
+.idea/
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+.vscode/
+
+# Angular
+.angular/cache
+
+# System
+.DS_Store
+Thumbs.db
+
+# Environments — the committed environment.development.ts has empty
+# placeholder values. Never paste a real API key into a committed file.
+.env
+.env.*
+!.env.example
+
+# Misc
+*.log
