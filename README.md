@@ -2,7 +2,7 @@
 
 Streaming Gemini chat in **Angular 20** using **Signals** and the official `@google/genai` SDK, with a tiny **Cloud Run** proxy so the API key stays on the server.
 
-Companion repo for the dev.to / GDG article *"Streaming Gemini Responses in Angular with Signals — A Modern Chat UI in ~100 Lines, Shipped on Cloud Run."*
+Companion repo for the dev.to / GDG article *"Build a Streaming Gemini Chat in Angular with Signals — Then Ship It on Cloud Run."*
 
 ## What you get
 
